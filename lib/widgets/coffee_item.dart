@@ -23,7 +23,7 @@ class CoffeeItem extends StatelessWidget{
         GoRouter.of(context).push('/coffee/$name');
       },
       child: Container(
-          padding: EdgeInsets.all(5),
+          padding: EdgeInsets.all(8),
           margin: EdgeInsets.only(bottom: 10),
           decoration: BoxDecoration(
               color: Theme.of(context).colorScheme.surface,

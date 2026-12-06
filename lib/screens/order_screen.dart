@@ -33,7 +33,7 @@ class _OrderScreenState extends State<OrderScreen>{
     return Scaffold(
       backgroundColor: Theme.of(context).colorScheme.surface,
       bottomSheet: Container(
-        height: 160,
+        height: 120,
         padding: EdgeInsets.all(20),
         child: BottomSheet(
           onClosing: (){},
